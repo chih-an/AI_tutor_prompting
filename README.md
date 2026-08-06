@@ -1,1 +1,1 @@
-# AI_tutor_prompting
+# Cross-Platform Error Diagnostic Tutor
