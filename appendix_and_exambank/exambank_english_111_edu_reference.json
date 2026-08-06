@@ -1,0 +1,123 @@
+{
+  "來源說明": "111學年度學科能力測驗英文考科，財團法人大學入學考試中心基金會。標竿範例（Tier 1 完整版）。",
+  "年份": "111",
+  "考試別": "學測",
+  "科目": "英文",
+  "整體結構": "第壹部分選擇題(占62分)：一詞彙題1-10、二綜合測驗11-20（題組內填空）、三文意選填21-30（題組+共用選項庫A-J）、四篇章結構31-34（題組+完整句選項庫A-D）、五閱讀測驗35-46（三篇獨立文章各配3-4題）。第貳部分混合題47-49（題組，含填空/簡答/多選）。第參部分非選擇題：中譯英2題＋英文作文1題（看圖寫作）。",
+  "一_詞彙題": [
+    {"題號": 1, "題幹": "When Jeffery doesn't feel like cooking, he often orders pizza online and has it ______ to his house.", "選項": ["(A) advanced", "(B) delivered", "(C) offered", "(D) stretched"]},
+    {"題號": 2, "題幹": "Jane is the best ______ I have ever had. I cannot imagine running my office without her help.", "選項": ["(A) assistant", "(B) influence", "(C) contribution", "(D) politician"]},
+    {"題號": 3, "題幹": "The temple celebrated Mazu Festival by hosting ten days of lion dances, Taiwanese operas, and traditional hand ______ shows.", "選項": ["(A) chat", "(B) quiz", "(C) puppet", "(D) variety"]},
+    {"題號": 4, "題幹": "The new vaccine was banned by the Food and Drug Administration due to its ______ fatal side effects.", "選項": ["(A) potentially", "(B) delicately", "(C) ambiguously", "(D) optionally"]},
+    {"題號": 5, "題幹": "______ the photos with dates and keywords help you sort them easily in your file.", "選項": ["(A) Tagging", "(B) Flocking", "(C) Rolling", "(D) Snapping"]},
+    {"題號": 6, "題幹": "An ______ person is usually pleasant and easy to get along with, but don't expect that he or she will always say \"yes\" to everything.", "選項": ["(A) enormous", "(B) intimate", "(C) agreeable", "(D) ultimate"]},
+    {"題號": 7, "題幹": "Hidden deep in a small alley among various tiny shops, the entrance of the Michelin star restaurant is barely ______ to passersby.", "選項": ["(A) identical", "(B) visible", "(C) available", "(D) remarkable"]},
+    {"題號": 8, "題幹": "The original budget for my round-island trip was NT$5,000, but the ______ cost is likely to be 50 percent higher.", "選項": ["(A) moderate", "(B) absolute", "(C) promising", "(D) eventual"]},
+    {"題號": 9, "題幹": "After watching a TV program on natural history, Adam decided to go on a ______ for dinosaur fossils in South Dakota.", "選項": ["(A) trial", "(B) route", "(C) strike", "(D) quest"]},
+    {"題號": 10, "題幹": "With pink cherry blossoms blooming everywhere, the valley ______ like a young bride under the bright spring sunshine.", "選項": ["(A) bounces", "(B) blushes", "(C) polishes", "(D) transfers"]}
+  ],
+  "二_綜合測驗": {
+    "第11至15題": {
+      "文章主題": "book town（書鎮）的起源與各地發展特色，兼及數位閱讀時代下實體書的重要性",
+      "文章": "A book town is a rural town in which second-hand and antiquarian bookshops are concentrated. The concept was [11] by Richard Booth, who opened the first second-hand bookshop in Hay-on-Wye, UK in 1961. Following him, many local people opened their own bookshops, and the small town soon became a model of sustainable rural development and tourism. Since the 1970s, book towns like Hay-on-Wye [12] up all over the world. Although all book towns have a great number of bookshops, that's where the similarities [13]. Each of these towns shows unique features of its own... an annual book festival is held in Hay-on-Wye... a monthly book talk that hosts authors to discuss their latest [14]. As digital reading is changing our traditional way of reading, book towns like Hay-on-Wye are particularly important to [15]...",
+      "題目": [
+        {"題號": 11, "選項": ["(A) initiated", "(B) represented", "(C) acknowledged", "(D) manipulated"]},
+        {"題號": 12, "選項": ["(A) spring", "(B) sprang", "(C) had sprung", "(D) have been springing"]},
+        {"題號": 13, "選項": ["(A) form", "(B) count", "(C) end", "(D) matter"]},
+        {"題號": 14, "選項": ["(A) trends", "(B) releases", "(C) agendas", "(D) announcements"]},
+        {"題號": 15, "選項": ["(A) get their worldwide fame", "(B) conform to the new mode", "(C) make their visitors satisfied", "(D) keep the printed word alive"]}
+      ]
+    },
+    "第16至20題": {
+      "文章主題": "飛機圓窗設計的科學原因（應力集中與方形窗破裂事故的歷史）",
+      "文章": "Airline passengers may have noticed that all plane windows have rounded edges... designed for reasons [16] aesthetics. In the early days of aviation, plane windows [17] square in shape. Then as commercial air travel became popular in the 1950s... three planes mysteriously broke apart in midair. The cause? Square windows. Scientists found that sharp corners are natural weak spots where stress concentrates. The problem is [18] when airplanes fly at higher altitudes...",
+      "題目": [
+        {"題號": 16, "說明": "介詞題（原文為 beyond/besides 之類選項，本段未完整擷取選項，需查原卷）"},
+        {"題號": 17, "說明": "時態題"},
+        {"題號": 18, "說明": "程度副詞題"},
+        {"題號": 19, "選項": ["(A) tolerate", "(B) improve", "(C) justify", "(D) obtain"]},
+        {"題號": 20, "說明": "選項待補（原卷第20題）"}
+      ],
+      "備註": "此題組16-18/20選項在原始擷取中不完整，之後可回原始PDF/docx補全，不影響整體結構參考價值"
+    }
+  },
+  "三_文意選填": {
+    "第21至30題": {
+      "文章主題": "特技演員(stunt person)產業的歷史演變：從默劇時代的業餘替身、西部片熱潮、1960-70年代技術發展，到今日CGI帶來的挑戰",
+      "文章": "A stunt person is a man or a woman who performs dangerous acts... paid to do daring actions that are deemed too [21] for the regular actor to perform... Stunt work emerged out of [22] over time... no [23] crew members to perform impressive stunts at that time... they often [24] things for the first time during the actual shooting... which [25] some their lives... audiences developed a taste for serial action movies, which [26] the use of dedicated stunt people... many cowboys... found a new [27] as a stunt person... The 1960s and '70s [28] the development of most modern stunt technology... it is now [29] to create very lifelike scenes without using real stunt people... there will always be a demand for the realism and thrilling [30] of an actual stunt.",
+      "共用選項庫": ["(A) possible", "(B) sensation", "(C) risky", "(D) cost", "(E) witnessed", "(F) professional", "(G) called for", "(H) tried out", "(I) necessity", "(J) career"],
+      "命題手法": "10個空格對應10個選項的一對一選填，選項庫涵蓋不同詞性(形容詞/名詞/動詞片語)，測驗文法功能與文意雙重判斷"
+    }
+  },
+  "四_篇章結構": {
+    "第31至34題": {
+      "文章主題": "日本盂蘭盆節(Obon)的由來、習俗與現代意義",
+      "文章": "Obon, or the Bon Festival, is a Japanese holiday that honors the spirits of the dead. [31] The festival usually lasts for four to five days in August... Celebration often begins with mukaebi (welcoming fire)... [32] Food offerings are presented at house altars and temples... [33] Paper lanterns and offerings are sent floating down rivers... Many areas will also organize bon-odori dances... [34] Originally dedicated to the deceased, the dances have now become a symbol of the summer festival themselves.",
+      "選項庫（完整句子選填）": [
+        "(A) Some people also visit the cemetery to clean up the family graves and pray for their ancestors.",
+        "(B) Such festive activities are usually held in parks, temples, and other public places around Japan.",
+        "(C) Obon concludes with another bonfire, okuribi, lighting up the sky to see the ancestors' spirits off.",
+        "(D) Originating from the Chinese Ghost Festival, this annual event has evolved into a time of family reunion."
+      ],
+      "命題手法": "篇章結構題型：4個空格從4個完整句子選項中選填，測驗段落間邏輯銜接與篇章連貫性，而非單詞文法"
+    }
+  },
+  "五_閱讀測驗": [
+    {
+      "題組": "第35至38題",
+      "文章主題": "肯亞/坦尚尼亞的馬賽族(Maasai)：傳統服飾、勇士文化與串珠工藝",
+      "文章摘要": "介紹馬賽族的半游牧生活、對現代化的抵抗、傳統服飾shúkà的顏色意涵，以及串珠工藝的歷史演變（從天然材質到歐洲玻璃珠）",
+      "題目": [
+        {"題號": 35, "題型": "圖片辨識題（需依文字描述判斷哪張圖符合典型馬賽勇士形象）"},
+        {"題號": 36, "題幹": "What can we learn from the passage about the Maasai people?", "選項": ["(A) They have been urged by governments to leave behind their traditions.", "(B) They resist foreign influence because they were enslaved in the past.", "(C) A boy has to kill a lion by himself before becoming an adult.", "(D) A Maasai woman is usually good at beadwork and farming."]},
+        {"題號": 37, "題幹": "Which of the following is true about Maasai clothing and beadwork?", "選項": ["(A) Striped and patterned cloth is preferred by young adults.", "(B) Young men cannot wear black until they become warriors.", "(C) Colorful glass jewelry became popular after the 19th century.", "(D) The color of the shúkà represented one's importance in the tribe."]},
+        {"題號": 38, "題幹": "Why does the author quote Blixen's comment at the end of the third paragraph?", "選項": ["(A) To explain how Maasai warriors hunt for deer in the wild.", "(B) To exemplify the types of weapons used by Maasai warriors.", "(C) To emphasize that weapons are an inseparable part of a Maasai warrior's outfit.", "(D) To show the similarities between the behavior of a Maasai warrior and that of a male deer."]}
+      ]
+    },
+    {
+      "題組": "第39至42題",
+      "文章主題": "安全帽(hard hat)的發明史：1919年Edward Bullard發明，材質演進，顏色分級制度，全球市場規模",
+      "題目": [
+        {"題號": 39, "題幹": "Which of the following aspects about hard hats is NOT discussed in the passage?", "選項": ["(A) Their functions.", "(B) Their appearances.", "(C) Their materials.", "(D) Their limitations."]},
+        {"題號": 40, "題幹": "In what order did the following protective hats appear? a. fiberglass hats b. hats with see-through shields c. hats with canvas and leather d. hats with tar over them", "選項": ["(A) dcab", "(B) cdba", "(C) cbad", "(D) dcba"], "命題手法": "時間順序排列題，需綜合全文多處時間線索"},
+        {"題號": 41, "題幹": "According to the passage, which of the following statements is true about the hard hat?", "選項": ["(A) Global sales have doubled every ten years.", "(B) The inspiration came from the inventor's wartime experience.", "(C) It was standard equipment for construction workers in the 1920s.", "(D) Different colors are used in different industries to signal the roles of people on site."]},
+        {"題號": 42, "題幹": "Which of the following words are used in the passage to refer to the hard hat? a. tool b. code c. device d. helmet e. accessory f. headgear", "選項": ["(A) a, b, d, e", "(B) a, c, d, f", "(C) c, d, e, f", "(D) a, d, e, f"], "命題手法": "同義詞彙替換辨識題，測驗對全文用字的掌握"}
+      ]
+    },
+    {
+      "題組": "第43至46題",
+      "文章主題": "斑馬魚(zebrafish)的自我修復能力研究：視網膜再生機制與GABA神經傳導物質的角色，及對人類醫學的潛在應用",
+      "題目": [
+        {"題號": 43, "題幹": "What can we learn about zebrafish from the passage?", "選項": ["(A) How they should be studied in labs.", "(B) Where they derive their regenerative ability.", "(C) Why they share humans' genetic code.", "(D) What they may offer in medical advancements."]},
+        {"題號": 44, "題幹": "Which of the following statements is true regarding GABA in zebrafish?", "選項": ["(A) Increasing GABA level facilitates neuron activities.", "(B) There is a high level of GABA in the brain of zebrafish.", "(C) Lowering GABA levels in the brain can stimulate retina regrowth.", "(D) GABA contains chemical elements that trigger the growth of neurons."]},
+        {"題號": 45, "題幹": "Which of the following is closest in meaning to \"replicated\" in the third paragraph?", "選項": ["(A) Reproduced.", "(B) Reassembled.", "(C) Recycled.", "(D) Restored."], "命題手法": "詞義猜測題（同義詞替換）"},
+        {"題號": 46, "題幹": "According to the passage, which of the following is an opinion, but NOT a fact?", "選項": ["(A) Humans and zebrafish have 70 percent of genes in common.", "(B) Zebrafish can quickly recover vision after damage to the retina.", "(C) Scientists are testing if the GABA theory works on mice as it does on zebrafish.", "(D) Understanding regeneration in zebrafish may allow humans to regrow their organs."], "命題手法": "事實vs意見辨析題，測驗批判性閱讀能力"}
+      ]
+    }
+  ],
+  "第貳部分_混合題": {
+    "第47至49題": {
+      "題組主題": "兩位難民奧運選手的真實故事：敘利亞游泳選手Yusra Mardini與剛果柔道選手Popole Misenga",
+      "文章": "雙欄對照文章，分別敘述兩人的難民背景、如何透過運動找到出路、參與奧運難民代表隊的經過",
+      "題目": [
+        {"題號": 47, "題型": "填空（依文意從文中各選一詞並做適當字形變化，4分）", "題幹": "With her amazing courage and swimming skills, Yusra Mardini was not only able to save lives but also fulfill her dream of (A) in the Olympic Games. / Judo helped Popole Misenga to be strong both physically and mentally, and gave him the courage to escape from the (B) of his coaches."},
+        {"題號": 48, "題型": "簡答（2分）", "題幹": "Which word in Popole Misenga's story means \"protection given by a country or embassy to refugees from another country\"?"},
+        {"題號": 49, "題型": "多選題（4分）", "題幹": "請從下列(A)到(F)中，選出對Yusra Mardini 和 Popole Misenga都正確的選項。", "選項": ["(A) Being an Olympic medalist.", "(B) Growing up in an orphanage.", "(C) Joining the Olympic Games more than once.", "(D) Leaving his/her hometown because of war.", "(E) Showing talent in sports after going to a foreign country.", "(F) Traveling through several countries before securing protection."]}
+      ]
+    }
+  },
+  "第參部分_非選擇題": {
+    "中譯英": ["飼養寵物並非一項短暫的人生體驗，而是一個對動物的終生承諾。", "在享受寵物所帶來的歡樂時，我們不該忽略要善盡照顧他們的責任。"],
+    "英文作文": {
+      "字數要求": "至少120個單詞，分兩段",
+      "題目": "提示：不同的公園，可能樣貌不同，特色也不同。請以此為主題，並依據兩張圖片的內容，寫一篇英文作文。第一段描述圖A和圖B中的公園各有何特色，第二段則說明你心目中理想公園的樣貌與特色，並解釋你的理由。",
+      "命題手法": "看圖寫作，需比較兩張圖片異同再延伸個人觀點，是學測英文作文的典型雙圖比較＋個人觀點結構"
+    }
+  },
+  "整體命題風格觀察": [
+    "詞彙題（Q1-10）多考「精確語意辨析」而非單純難詞，四個選項常詞性相同、語意相近，需靠上下文語境判斷最適詞",
+    "綜合測驗、文意選填、篇章結構三種填空題型難度遞增：綜合測驗考單句文法/詞義，文意選填需理解全文邏輯選對詞性與語意的詞，篇章結構需理解段落論述邏輯選對完整句子",
+    "閱讀測驗選材多元且時事/知識性強：文化人類學(馬賽族)、工業設計史(安全帽)、生物醫學研究(斑馬魚)、人權時事(難民運動員)，顯示學測英文重視跨領域閱讀素養而非純語言能力",
+    "非選擇題持續採「中譯英＋看圖作文」固定結構，看圖作文近年穩定要求雙圖比較＋個人觀點延伸"
+  ]
+}
